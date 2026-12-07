@@ -16,8 +16,8 @@ This repository contains sample applications that demonstrate sorting functional
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+- Visual Studio 2022 (latest) or Visual Studio Code
+- .NET 10 SDK
 
 ## How to Run the Project
 
@@ -47,7 +47,7 @@ dotnet run
 
 - `Sorting_Grid_Server/` — contains the Blazor Server sample application demonstrating Syncfusion Blazor DataGrid sorting.
 - `Sorting_Grid_Wasm/` — contains the Blazor WebAssembly sample application demonstrating Syncfusion Blazor DataGrid sorting.
-- `Sorting_Grid_Server/Pages/` — contains the Blazor pages that render the DataGrid sorting examples. 
+- `Sorting_Grid_Server/Components/Pages/` — contains the Blazor pages that render the DataGrid sorting examples. 
 - `Sorting_Grid_Wasm/Pages/` — contains the Blazor pages that render the DataGrid sorting examples. 
 
 ## Support and Feedback
